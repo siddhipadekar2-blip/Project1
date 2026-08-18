@@ -1,0 +1,13 @@
+.BB{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+}
+.sk{
+    text-align:right;
+}
+img{
+height:300px;
+width:300px;
+}
